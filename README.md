@@ -44,7 +44,7 @@ I enjoy working with data and using technology to transform **raw data into mean
 
 <div align="center">
 
-### 🚀 Data Science • Generative AI • Machine Learning • Data Analytics
+### • Data Science • Generative AI • Machine Learning • Data Analytics
 
 **Learning • Building • Analyzing • Improving**
 
