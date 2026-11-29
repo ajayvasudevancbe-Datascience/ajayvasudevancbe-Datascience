@@ -138,12 +138,17 @@ Hello! I'm **Ajay Vasudevan**, a Data Science student passionate about using dat
   <img width="75%" src="https://streak-stats.demolab.com?user=ajayvasudevancbe-Datascience&theme=merko&hide_border=true&ring=00C9A7&fire=00A8E8&background=102820" alt="GitHub Contribution Streak"/>
 </p>
 
-## 🌿 Contribution Activity
+## 🌿 GitHub Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ajayvasudevancbe-Datascience&bg_color=102820&color=B7E4C7&line=00C9A7&point=00A8E8&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+  <a href="https://github.com/ajayvasudevancbe-Datascience">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajayvasudevancbe-Datascience&bg_color=102820&color=B7E4C7&line=00C9A7&point=00A8E8&area=true&hide_border=true"
+      alt="Ajay's GitHub Contribution Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
-
 ---
 
 ## 🤝 Connect With Me
