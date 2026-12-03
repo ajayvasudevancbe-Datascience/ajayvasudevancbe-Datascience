@@ -1,10 +1,10 @@
 # 👋 Hi, I'm Ajay Vasudevan
 
-### B.Sc. Data Science Student | Data Science • AI/ML • GenAI • Blockchain
+### Aspiring Data Science & Generative AI Professional | B.Sc. Data Science
 
 📍 Coimbatore, Tamil Nadu, India
 
-I am a Data Science student interested in building practical, data-driven applications using Python, Machine Learning, Deep Learning, NLP and Generative AI. I enjoy turning datasets and AI models into useful projects, documenting the workflow, and continuously improving my engineering skills.
+I am a Data Science student focused on building practical solutions with Python, data analysis, Machine Learning, Deep Learning, NLP and Generative AI. I enjoy transforming data and AI models into useful applications, documenting my work, and continuously improving my technical skills.
 
 ## 🎓 Education
 
@@ -40,12 +40,17 @@ I am a Data Science student interested in building practical, data-driven applic
 
 ➡️ **[Explore all public repositories](https://github.com/ajayvasudevancbe-Datascience?tab=repositories)**
 
-## 🎯 Career Interests
+## 🎯 Career Focus
 
-- Data Science and Data Analytics
-- Artificial Intelligence and Machine Learning
-- Generative AI, LLMs and RAG applications
-- Blockchain technology
+Seeking **fresher / entry-level full-time opportunities** in:
+
+- Data Science
+- Data Analyst / Business Data Analyst
+- Machine Learning / AI Engineer
+- Generative AI / GenAI Developer
+- LLM and RAG Application Developer
+
+**Preferred location:** Coimbatore, Tamil Nadu; also open to suitable opportunities in other locations.
 
 ## 📫 Connect
 
